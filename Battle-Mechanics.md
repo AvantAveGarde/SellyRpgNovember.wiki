@@ -45,7 +45,9 @@ Charge mechanics:
 * Your character improves automatically with story progress.
 
 ### Idea 3
-* Your character improves when defeating certain powerful enemies in the world that do not respawn.
+* Your character improves when defeating certain powerful enemies in the world that do not respawn (bosses or minibosses).
+* Your abilities might progress according to what abilities the enemy used. (Melee / Block / Elemental)
+* Defeating a "level boss" grants you an additional charge slot.
 
 ## Effects of Progression
 
