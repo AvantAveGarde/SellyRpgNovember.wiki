@@ -1,5 +1,11 @@
 Welcome to the SellyRpgNovember wiki!
 
+# Project Description
+* Top-down RPG.
+* Throwback mechanic: Absorb enemy attacks to use against them.
+* Low-res pixel aesthetic.
+* Developed in Godot.
+
 # Development Roles
 * Myth & Avant - Programming - Enemy Movement, Tile Map Creation and Player Movement
 * Azure & Yoshi - Programming - Combat System & Combat Calculations / EXP
