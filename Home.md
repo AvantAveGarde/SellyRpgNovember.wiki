@@ -1,7 +1,7 @@
 Welcome to the SellyRpgNovember wiki!
 
 # Project Description
-* Top-down RPG.
+* Top-down action RPG.
 * Throwback mechanic: Absorb enemy attacks to use against them.
 * Low-res pixel aesthetic.
 * Developed in Godot.
