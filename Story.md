@@ -34,6 +34,16 @@ Starts in a field.
 
 > While roaming the hills of Sellia looking for wild roots to harvest, Caleb became strangely drowsy and fell asleep on a bed of grass. In his dream, he was visited by the goddess Ordo who told him of the ice demon lord's return and offered him the power to save the kingdom- the power to turn the enemy's own might against him. When Caleb awoke, he found a beautiful engraved shield beside him.
 
+##alteration to this version
+
+The farmboy turning into his ancestor's footsteps
+
+>when Caleb inspects the shield more closely the pattern on it suddenly looks very similar. It's the same kind of engravings that are on the sword that hangs above the fireplace. It belongs to his grandfather, and he got it from his grandfather. 
+>He remembers the stories grandpa would tell about his great-grandfather being approached by a goddess and giving him the sword, and that his grandfather had so much elemental power that with one blow he froze over the entire north, together with the demon king. 
+>Caleb's family was once an important family of Nobility due to his ancestor's big role in sealing the archdemon, but through time and family conflict they had been reduced to fairly poor farmers.
+>He never saw the stories as much more than fairy tales, but with the shield next to him Caleb realised it was his turn now to defeat the demon and redeem his family's former glory.
+>He shows his grandfather the shield and tells him what happened, and the grandfather realises the duty is now upon Caleb. He takes the sword and hands it to Caleb.
+
 ### Version 2
 
 The "criminal-turned-hero" version.
@@ -53,6 +63,23 @@ Starts in a wrecked prison.
 >The goddess charged Caleb, of all people, with saving the kingdom from the frigid archdemon "Zarmos" who had escaped from his confinement beneath the ice. She presented Caleb with an engraved shield, a heavenly artifact said to return the enemies' own strength against them, and then vanished.
 >
 >Caleb was bored and needed a good stretch, so he decided to play along.
+
+##alterations to this version
+
+The criminal forced into combat
+
+>the deity was one of the keepers of the underworld, and she showed him the kind of torment he would face if Caleb did not make up for his sins by turning his sword to the archdemon and saving the kingdom, thus saving himself.
+
+The criminal protector
+
+>A: Caleb (grew up on the streets and) is trying to get food and medicin for his childhood friend(or any other person close to him) that is struggling with her health. His only option ever was to steal and eventually maybe kill or do other criminal things (smuggling maybe) to get by. He never liked to do any harm but his friend's life was much more important to him than the lives of the people he harmed. When the goddess appeared before him she tells Caleb that this archdemon is dangerous to his friend aswell, and that if he manages to defeat him he would never have to turn to crime to keep him and his childhood friend alive anymore. 
+
+The framed innocent prisoner
+
+>Caleb once witnessed a murder/robbery and was then forced to take the blame for it. OR Caleb was then forced to join in or get beaten up/murdered as well, and then blackmailed to join the criminals and eventually betrayed. 
+>When the goddess appears before him he sees this as his chance to redeem himself in the eyes of his people, his friends, his family. Longing for acceptance by his kingdom he heads out on his quest.
+>**In this version it's very easy to allow for the enemies to sway him to turn their side which could give a funny turn of events**
+
 
 ### Version 3
 
