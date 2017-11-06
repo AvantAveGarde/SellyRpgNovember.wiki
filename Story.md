@@ -34,7 +34,7 @@ Starts in a field.
 
 > While roaming the hills of Sellia looking for wild roots to harvest, Caleb became strangely drowsy and fell asleep on a bed of grass. In his dream, he was visited by the goddess Ordo who told him of the ice demon lord's return and offered him the power to save the kingdom- the power to turn the enemy's own might against him. When Caleb awoke, he found a beautiful engraved shield beside him.
 
-# alteration to this version
++ alteration to this version
 
 The farmboy turning into his ancestor's footsteps
 
@@ -64,7 +64,7 @@ Starts in a wrecked prison.
 >
 >Caleb was bored and needed a good stretch, so he decided to play along.
 
-# alterations to this version
++ alterations to this version
 
 The criminal forced into combat
 
