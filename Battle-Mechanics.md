@@ -33,7 +33,7 @@ Charge mechanics:
 
 ## How to Progress
 
-### Idea 1
+### Idea 1 - Training
 * Your character will improve automatically while performing certain actions
 * Progression is based on the number of actions you have performed for that category
 * There are three categories to progress trough:
@@ -41,13 +41,18 @@ Charge mechanics:
   * Blocking/Absorption
   * Elemental Properties (one for each element)
 
-### Idea 2
+### Idea 2 - Story progression
 * Your character improves automatically with story progress.
+* New traits and effects are unlocked based on your story progression.
 
-### Idea 3
-* Your character improves when defeating certain powerful enemies in the world that do not respawn (bosses or minibosses).
-* Your abilities might progress according to what abilities the enemy used. (Melee / Block / Elemental)
+### Idea 3 - Triggers
+* Your character improves by activating certain triggers within the world. Examples:
+  * Defeating certain powerful enemies in the world that do not respawn (bosses or minibosses).
+    * Your abilities might progress according to what abilities the enemy used. (Melee / Block / Elemental)
+  * Doing certain (not repeatable) mini-quests.
+  * Collection of certain items.
 * Defeating a "level boss" grants you an additional charge slot.
+* Progression could be a mix of direct additional traits (e.g. when killing a boss) and exp based systems (e.g. collecting an exp items)
 
 ## Effects of Progression
 
