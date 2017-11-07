@@ -80,6 +80,11 @@ The framed innocent prisoner
 >When the goddess appears before him he sees this as his chance to redeem himself in the eyes of his people, his friends, his family. Longing for acceptance by his kingdom he heads out on his quest.
 >**In this version it's very easy to allow for the enemies to sway him to turn their side which could give a funny turn of events**
 
++ **More alteration*
+The petty criminal
+>Celeb is a mischievous rascal that lives by his own rules. Over and over again had he caused problems to the people around him, but never so much as to make him a criminal. He also never stays at the same place for too long, so the best the people could do is endure his little pranks and wait until he moves on.
+>Despite not caring too much about the people around him, he still has his own morals and lives up to them. E.g. he would never inflict direct harm to a person unless he has to. In the end, he lived a carefree life on the cost of other people's grief.
+>But that changed when Celeb did get on the nerve of the wrong person. That person framed him as a criminal and send the guards at him, ultimately making him end up in prison.
 
 ### Version 3
 
