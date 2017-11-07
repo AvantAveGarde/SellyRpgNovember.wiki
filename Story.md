@@ -24,32 +24,28 @@ The Kingdom
 The Goddess
 * Ordo
 
-# Protagonist
+# Story
+Some rough story ideas. Most of them are just about the protagonist's back- and starting story, but some of them also include information about additional cast.
 
-### Version 1
+## Version 1
+- Generic person becomes a hero
 
-The "farmboy-turned-hero" version.
-
+### The "farmboy-turned-hero" version.
 Starts in a field.
-
 > While roaming the hills of Sellia looking for wild roots to harvest, Caleb became strangely drowsy and fell asleep on a bed of grass. In his dream, he was visited by the goddess Ordo who told him of the ice demon lord's return and offered him the power to save the kingdom- the power to turn the enemy's own might against him. When Caleb awoke, he found a beautiful engraved shield beside him.
 
-+ **alteration to this version**
-
-The farmboy turning into his ancestor's footsteps
-
+### The farmboy turning into his ancestor's footsteps
 >when Caleb inspects the shield more closely the pattern on it suddenly looks very similar. It's the same kind of engravings that are on the sword that hangs above the fireplace. It belongs to his grandfather, and he got it from his grandfather. 
 >He remembers the stories grandpa would tell about his great-grandfather being approached by a goddess and giving him the sword, and that his grandfather had so much elemental power that with one blow he froze over the entire north, together with the demon king. 
 >Caleb's family was once an important family of Nobility due to his ancestor's big role in sealing the archdemon, but through time and family conflict they had been reduced to fairly poor farmers.
 >He never saw the stories as much more than fairy tales, but with the shield next to him Caleb realised it was his turn now to defeat the demon and redeem his family's former glory.
 >He shows his grandfather the shield and tells him what happened, and the grandfather realises the duty is now upon Caleb. He takes the sword and hands it to Caleb.
 
-### Version 2
+## Version 2
+A criminal becomes the hero
 
-The "criminal-turned-hero" version.
-
+### The bad criminal
 Starts in a wrecked prison.
-
 > A violent shaking woke Caleb from his shallow sleep. Cracks shot across the cell walls and floor, a brief warning before sheets of ice grew from the hallway, disrupting the building structure and opening a gaping hole in the bars that had confined the young man.
 >
 > Not one to miss a chance for escape, and not particularly concerned with the strange silence within the prison, Caleb made his way through the rubble and ruin. Luckily, he quickly found his sword on the way out.
@@ -64,25 +60,18 @@ Starts in a wrecked prison.
 >
 >Caleb was bored and needed a good stretch, so he decided to play along.
 
-+ **alterations to this version**
-
-The criminal forced into combat
-
+### The criminal forced into combat
 >the deity was one of the keepers of the underworld, and she showed him the kind of torment he would face if Caleb did not make up for his sins by turning his sword to the archdemon and saving the kingdom, thus saving himself.
 
-The criminal protector
-
+### The criminal protector
 >A: Caleb (grew up on the streets and) is trying to get food and medicin for his childhood friend(or any other person close to him) that is struggling with her health. His only option ever was to steal and eventually maybe kill or do other criminal things (smuggling maybe) to get by. He never liked to do any harm but his friend's life was much more important to him than the lives of the people he harmed. When the goddess appeared before him she tells Caleb that this archdemon is dangerous to his friend aswell, and that if he manages to defeat him he would never have to turn to crime to keep him and his childhood friend alive anymore. 
 
-The framed innocent prisoner
-
+### The framed innocent prisoner
 >Caleb once witnessed a murder/robbery and was then forced to take the blame for it. OR Caleb was then forced to join in or get beaten up/murdered as well, and then blackmailed to join the criminals and eventually betrayed. 
 >When the goddess appears before him he sees this as his chance to redeem himself in the eyes of his people, his friends, his family. Longing for acceptance by his kingdom he heads out on his quest.
 >**In this version it's very easy to allow for the enemies to sway him to turn their side which could give a funny turn of events**
 
-+ **More alteration**
-
-The petty criminal
+### The petty criminal
 >Celeb is a mischievous rascal that lives by his own rules. Over and over again had he caused problems to the people around him, but never so much as to make him a criminal. Luckily, he never stays at the same place for too long, so people just need to endure his little pranks until he moves to the next town.
 >While he doesn't seem to care about other people too much, he still has it's own morals he holds unto.
 >But that changed when Celeb did tick off of the wrong person. Quickly he got framed as a criminal, guards were chasing him and ultimately he ended up in a prison. With no friends or people that care for him, he now finds himself in a hopeless situation. All he can do is quietly waiting until he is put to judgement for a crime he never did.
@@ -103,12 +92,11 @@ The goddess is an honest and innocent being that truly wishes for the wellbeing 
 If helping the goddess, simply because she asked him to, isn't enough (after all, kindhearted as the goddess is, she wouldn't force him to do so), he could be convinced by the promise of being bestowed more power and/or fame if he succeeds in her quest.
 The goddess would then travel with him and serve as a contrast and good conscious towards Celebs past actions and mistakes. She would constantly complain about how bad his old livestyle was, asks that he should change, while demanding to help each and every NPCs. And every time he finds an "excuse" not to help someone (or maybe even throw them into more danger) and the results of this come to light at some later point, the goddess would nag and complain about his choice. This would also serve as an indirect indicator that the game might have multiple endings.
 
-### Version 3
+## Version 3
+A high-class hero
 
-The "dutiful-prince-turned-hero" version.
-
+### The "dutiful-prince-turned-hero" version.
 Starts in a town.
-
 > Caleb was a prince in a time of peace, indeed the youngest of the Sellian princes. He had hardly known conflict beyond the petty squabbles of any human culture. The townspeople knew him for his passion and diligence. Yet he longed to one day be more- to be the embodiement of a hero.
 >
 > It was no small surprise when the goddess herself appeared before Caleb. "I will give you what you seek, and in turn you must destroy what we gods could only seal away." A beautiful engraved shield was entrusted to Caleb- a weapon made by gods for a human to wield, a weapon that could only do harm to those who dealt the first blow.
