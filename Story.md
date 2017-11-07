@@ -80,11 +80,28 @@ The framed innocent prisoner
 >When the goddess appears before him he sees this as his chance to redeem himself in the eyes of his people, his friends, his family. Longing for acceptance by his kingdom he heads out on his quest.
 >**In this version it's very easy to allow for the enemies to sway him to turn their side which could give a funny turn of events**
 
-+ **More alteration*
++ **More alteration**
+
 The petty criminal
->Celeb is a mischievous rascal that lives by his own rules. Over and over again had he caused problems to the people around him, but never so much as to make him a criminal. He also never stays at the same place for too long, so the best the people could do is endure his little pranks and wait until he moves on.
->Despite not caring too much about the people around him, he still has his own morals and lives up to them. E.g. he would never inflict direct harm to a person unless he has to. In the end, he lived a carefree life on the cost of other people's grief.
->But that changed when Celeb did get on the nerve of the wrong person. That person framed him as a criminal and send the guards at him, ultimately making him end up in prison.
+>Celeb is a mischievous rascal that lives by his own rules. Over and over again had he caused problems to the people around him, but never so much as to make him a criminal. Luckily, he never stays at the same place for too long, so people just need to endure his little pranks until he moves to the next town.
+>While he doesn't seem to care about other people too much, he still has it's own morals he holds unto.
+>But that changed when Celeb did tick off of the wrong person. Quickly he got framed as a criminal, guards were chasing him and ultimately he ended up in a prison. With no friends or people that care for him, he now finds himself in a hopeless situation. All he can do is quietly waiting until he is put to judgement for a crime he never did.
+>Or at least that's what it looked like, until he met a beautiful goddess...
++ Notes:
+With the promise of being a hero and all the benefits (on top of the only alternative being to be hanged), Celeb's reason to take up the task is solid, but not unshakable. On top of that, his bad reputation could provide some additional twist to the story and/or how he interacts with the world. NPCs he is going to protect could make some remarks about his past doings, might demand an apology (possibly in the form as sidequests) or even set up a trap for him in order to get revenge. It could also serve as a tool to showcase his accomplishments by gradually making the NPCs more accepting.
+At the same time thought, it opens up the possibility for not helping the NPCs and still being a dick towards them. This could be used to create multiple endings. E.g. one in which he becomes a true hero, accepted by all (or at least most), being freed from his (undeserved) criminal charges and being able to finally live a life full of luxury.
+Or the people don't give a fuck, claim that he isn't a true hero at all that caused more trouble than the Lich King himelf and in the end he is being put into prison again for the initial crime he was charged with on top of all the other things that happened during the game. And ofc, anything inbetween as well.
+
++ *optional information*
+Depending on how the goddess is being designed, the story could progress a bit differently.
+   + Goddess version 1:
+The goddess is a basicly Aqua (from konosuba), lazy and mischievous, that simply choose Celeb because it seemed to be easy to convince him to do it. By offering him a choice to either rot away in prison until he is being hanged, or to take up that shield and become the hero that saves the world, Celeb was easily convinced to help her.
+Optionally, it could be the goddess own fault that the Lich King (or whatever else the antagonist is gonna be) had risen to power and is now. She then was forced by her older siblings to fix it, but is too lazy to do it herself, so she took Celeb as her "minion" in order to do it for her. She could also be forced to actually travel with him in as a form of punishment and to ensure that the task is being performed properly. She could take up the form of a ghost or pixi, that's only visible to Celeb. Or maybe forced into his subconsciousnes, unable to manifest herself. (with occasional takeovers of his body)
+
+   + Goddess version 2:
+The goddess is an honest and innocent being that truly wishes for the wellbeing of all living beings. But due to her personality, the Lich King exploited her and managed to shatter her power into multiple fragments. These fragments are now scattered across the World/Kingdom/Planet/Universe/YourMamasAnus and the goddess is left nearly powerless. While searching for the fragments, she encountered Celeb, and upon hearing his story about being framed for a crime he didn't do, she decided to help him. But only if he helps her in return, finding the lost fragments of her power and taking up the Lich King.
+If helping the goddess, simply because she asked him to, isn't enough (after all, kindhearted as the goddess is, she wouldn't force him to do so), he could be convinced by the promise of being bestowed more power and/or fame if he succeeds in her quest.
+The goddess would then travel with him and serve as a contrast and good conscious towards Celebs past actions and mistakes. She would constantly complain about how bad his old livestyle was, asks that he should change, while demanding to help each and every NPCs. And every time he finds an "excuse" not to help someone (or maybe even throw them into more danger) and the results of this come to light at some later point, the goddess would nag and complain about his choice. This would also serve as an indirect indicator that the game might have multiple endings.
 
 ### Version 3
 
