@@ -40,6 +40,19 @@
 #### Ranged/Projectiles Attacks
 * When parried, reflects the projectile towards your crosshair
 
+## Elements
+There are two types of elements:
+### Base Elements:
+* Take up exactly one charge slot.
+* Thus they can't be split up when absorbed.
+* Can be combined into fused elements.
+### Fused Elements:
+* Are made of multiple base elements.
+* Take up multiple charge slots, based on the number of base elements used.
+* When only partially absorbed (not enough free charges left), it will be split into parent elements.
+   * Only sub-elements can be split. Main elements have to be absorbed fully.
+   * The parent element could either be a base element, or another fused element.
+
 ## Absorb mechanics:
 ### Charges
 * The number of available slots for charges are based on your level/progression
