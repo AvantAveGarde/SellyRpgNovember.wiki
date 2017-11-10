@@ -124,3 +124,128 @@ In the end, Caleb defeats the demon lord, and the goddess congratulates him and 
 # Bonus Post-Game
 
 There are lingering minions in the land for Caleb to cleanup. Extra levels with extra challenging enemies. Level up even further than was possible before. What horror might exist in _Zarmos' Basement_?
+
+# Story Script Draft
+
+I'm trying to keep the dialog minimal, relying on gameplay portions to carry as much of the story as they can.
+
+## Chapter 0 / Prologue / Tutorial
+
+### Scene: Black screen with text
+
+    He really tried hard.
+    To protect his family and keep them fed, he had to do many things that haunted his nightmares.
+    Now his family was gone and he was imprisoned.
+    There was no more reason to fight.
+
+### Scene: Prison
+
+*crash!*
+
+The protagonist wakes up in his cell to find a woman standing before him, wielding a spear and shield, and bleeding profusely (and breathing heavily). The back wall of his cell has been smashed open.
+
+[interact with her, or scripted cutscene]
+
+    [full image of the woman wielding a shield and spear]
+    Woman: You- what's your name?
+    Protagonist: <Name>.
+    Woman: <Name>, take this shield if you want to survive.
+
+[shield is received]
+
+The woman walks through the hole in the wall.
+
+You follow her, leaving the prison.
+
+### Scene: Grassy/icy land outside prison.
+
+    Woman: Now, do as I tell you.
+    Woman: Block the demon's attacks with your shield.
+    [tutorial: hold RMB to block attacks]
+
+A demon begins attacking you. Once you have successfully blocked an attack, the next tutorial text pops up. If your health drops too low, the woman heals you. Or maybe you just die.
+
+    Woman: Good. Now look out. He's getting ready to throw fire.
+    Woman: You can absorb magical[/elemental] attacks with this shield.
+    [tutorial: hold RMB and press LMB to absorb attacks]
+
+The tutorial does not proceed until you successfully absorb a fire attack.
+
+    Woman: Now throw it back at him!
+    [tutorial: hold LMB and press RMB to release absorbed attacks]
+
+Once you successfully hit the skeleton with one of its own attacks, it dies.
+
+    [the demon dropped a sword]
+    [sword is received]
+    [tutorial: press LMB to perform a melee attack]
+    [tutorial: hold LMB to perform a heavy attack]
+
+    Woman: I apologize for my curt introduction. I am the celestial ice maiden "Glacia".
+    Glacia: The great demon Zarmos has broken free and is rampaging across the land.
+    Glacia: I sense in you the spirit of a noble hero.
+    Glacia: Will you fight to save this land?
+    no ->
+        Glacia: I can see a great weight in your expression.
+        Glacia: Is it the burden of loss? Or of past sins?
+        Glacia: Nothing can be done about the past. But the future is yours to claim.
+        Glacia: Will you fight to save this land?
+    no ->
+        Glacia: The celestials are stretched thin, and I have been weakened.
+        Glacia: Nothing stands between Zarmos and endless bloodshed.
+        Glacia: Will you fight to save this land?
+    no ->
+        Glacia: Please.
+    yes ->
+    Glacia: Thank you.
+    Glacia: Zarmos stole half of my powers, and the other half is imbued in this shield.
+    Glacia: Please treat it with care.
+    Glacia: I will assist you in any way that I can.
+
+## Chapter 1
+
+    [<Name> and Glacia fled to the nearby woodlands.]
+
+### Scene: Woodland
+
+    Glacia: Before you can stand against Zarmos, you must grow stronger.
+    Glacia: Defeat his generals and absorb their power.
+    Glacia: The first one is north of here.
+    
+The player goes through the woods, fighting low level monsters.
+
+### Scene: Deep Woodland
+
+Stronger enemies. At the end, they fight the first general (giant boar or dire wolf?), who might be relatively simple and easy, but still give a taste for how important the throwback mechanic is.
+
+## Chapter 2
+
+### Scene: Open Field
+
+### Scene: Open Field at Night
+
+Second general fight. (Cyclops?)
+
+## Chapter 3
+
+### Scene: Caves
+
+### Scene: Deep Caves
+
+Third general fight. (Giant slime? Giant bat?)
+
+## Chapter 4
+
+### Scene: Ice Plains
+
+### Scene: Ice Mountains
+
+Fourth general fight. (?)
+
+## Chapter 5
+
+### Scene: Fiery Underworld
+
+### Scene: Hell
+
+Zarmos fight.
